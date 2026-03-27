@@ -1,0 +1,11 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv(override=True)
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+
+MODEL_NAME = "gemini-2.5-flash"
+
+APP_TITLE = "🔥 Roast My Resume"
+APP_TAGLINE = "Get brutally honest AI feedback."
